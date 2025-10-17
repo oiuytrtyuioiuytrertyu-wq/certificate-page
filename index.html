@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Course Certificate</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: #f5f6f8;
+      font-family: Arial, sans-serif;
+    }
+    .wrap {
+      min-height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 20px;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    /* Certificate container */
+    .certificate-container {
+      display: inline-block;
+      margin-top: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,.12);
+      border: 1px solid #ddd;
+      background: white;
+    }
+
+    .certificate-container img {
+      max-width: 100%;
+      max-height: 90vh;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <button id="showCertBtn">Show Course Certificate</button>
+
+    <div class="certificate-container">
+      <!-- Replace with your certificate image -->
+      <img id="certImage" src="images/myphoto.jpg" alt="Certificate">
+    </div>
+  </div>
+
+  <script>
+    const certBtn = document.getElementById('showCertBtn');
+    const certImage = document.getElementById('certImage');
+
+    // Show certificate when button clicked
+    certBtn.addEventListener('click', function() {
+      certImage.style.display = 'block';
+      this.style.display = 'none';
+    });
+  </script>
+</body>
+</html>
